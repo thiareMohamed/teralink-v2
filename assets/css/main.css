@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-background: 248 250 252;
+  --color-surface: 255 255 255;
+  --color-surface-strong: 241 245 249;
+  --color-surface-muted: 255 255 255;
+  --color-foreground: 15 23 42;
+  --color-muted: 100 116 139;
+  --color-border: 148 163 184;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-background: 15 23 42;
+  --color-surface: 15 23 42;
+  --color-surface-strong: 30 41 59;
+  --color-surface-muted: 30 41 59;
+  --color-foreground: 241 245 249;
+  --color-muted: 148 163 184;
+  --color-border: 148 163 184;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[rgb(var(--color-background))] text-foreground font-sans antialiased;
+  background-image:
+    radial-gradient(circle at top, rgba(99, 102, 241, 0.08), transparent 22%),
+    radial-gradient(circle at 100% 10%, rgba(34, 211, 238, 0.06), transparent 18%);
+}
+
+.dark body {
+  background-image:
+    radial-gradient(circle at top, rgba(129, 140, 248, 0.14), transparent 22%),
+    radial-gradient(circle at 100% 10%, rgba(34, 211, 238, 0.08), transparent 18%);
+}
+
+::selection {
+  @apply bg-primary-500/20 text-foreground;
+}
+
+@layer components {
+  .app-shell {
+    @apply mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8;
+  }
+
+  .glass-panel {
+    @apply border border-border/60 bg-surface/80 shadow-panel backdrop-blur-xl;
+  }
+
+  .section-label {
+    @apply inline-flex items-center gap-2 rounded-full border border-primary-500/20 bg-primary-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-primary-700 dark:text-primary-200;
+  }
+
+  .headline {
+    @apply text-4xl font-semibold tracking-tight text-foreground sm:text-5xl lg:text-6xl;
+  }
+
+  .subheadline {
+    @apply text-base leading-7 text-slate-600 dark:text-slate-300 sm:text-lg;
+  }
+
+  .interactive-card {
+    @apply transition duration-300 ease-out hover:-translate-y-1.5 hover:shadow-soft;
+  }
+
+  .grid-overlay {
+    background-image: linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
+
+.page-enter-active,
+.page-leave-active,
+.layout-enter-active,
+.layout-leave-active {
+  transition: all 220ms ease;
+}
+
+.page-enter-from,
+.page-leave-to,
+.layout-enter-from,
+.layout-leave-to {
+  opacity: 0;
+  transform: translateY(10px);
+}

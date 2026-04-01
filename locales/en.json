@@ -1,0 +1,225 @@
+{
+  "common": {
+    "search": "Search",
+    "getStarted": "Get started",
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "reserveNow": "Reserve now",
+    "viewDetails": "View details",
+    "learnMore": "Learn more",
+    "perMonth": "/month",
+    "close": "Close",
+    "live": "Live",
+    "export": "Export",
+    "startingFrom": "Starting from",
+    "fullName": "Full name",
+    "email": "Email",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "weekend": "Weekend",
+    "nextWeek": "Next week"
+  },
+  "nav": {
+    "features": "Features",
+    "marketplace": "Marketplace",
+    "dashboard": "Dashboard",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "eyebrow": "Premium reservation orchestration",
+    "title": "A world-class booking experience for modern hospitality and services.",
+    "subtitle": "Teralink combines premium discovery, conversion-focused booking flows, and operational clarity for businesses that care about brand and speed.",
+    "primaryCta": "Launch dashboard",
+    "secondaryCta": "Explore services",
+    "pulseLabel": "Live booking pulse",
+    "pulseValue": "1,284 reservations",
+    "trusted": "Trusted booking flow",
+    "previewAlt": "Teralink dashboard preview",
+    "occupancyLabel": "Occupancy uplift",
+    "occupancyCopy": "Beautiful discovery pages turn browsers into confident guests.",
+    "automationLabel": "Automation layer"
+  },
+  "stats": {
+    "reservations": "reservations streamlined every month",
+    "satisfaction": "guest satisfaction across premium venues",
+    "countries": "countries served with multilingual storefronts"
+  },
+  "features": {
+    "label": "Why Teralink",
+    "title": "Designed like a premium SaaS, optimized like an operations platform.",
+    "copy": "Every touchpoint is crafted for trust, speed, and clarity - from discovery and booking to team workflows and analytics.",
+    "cards": {
+      "discovery": {
+        "title": "High-converting discovery",
+        "copy": "Search-first layouts, rich imagery, and premium service cards inspired by Airbnb-grade browsing."
+      },
+      "automation": {
+        "title": "Booking automation",
+        "copy": "Availability sync, waitlists, payment-ready flows, and elegant time slot selection with immediate feedback."
+      },
+      "insight": {
+        "title": "Executive visibility",
+        "copy": "Live metrics, calendar density, and reservation intelligence for operators who want signal at a glance."
+      }
+    }
+  },
+  "workflow": {
+    "label": "How it works",
+    "title": "Three steps from discovery to delighted repeat bookings.",
+    "discovery": {
+      "title": "Discover",
+      "copy": "Guests search by service type and city, compare premium cards, and shortlist in seconds."
+    },
+    "booking": {
+      "title": "Book",
+      "copy": "Clean calendars and frictionless time selection make reservation decisions fast and confident."
+    },
+    "ops": {
+      "title": "Operate",
+      "copy": "Teams manage inventory, reservations, and revenue with a clear SaaS-grade dashboard."
+    }
+  },
+  "useCases": {
+    "label": "Use cases",
+    "title": "Built for service categories where presentation matters.",
+    "football": {
+      "title": "Football booking",
+      "copy": "Manage pitches, teams, and dynamic slot occupancy with visual clarity."
+    },
+    "hotel": {
+      "title": "Hotels",
+      "copy": "Deliver direct-booking confidence with beautiful rooms, pricing, and guest flows."
+    },
+    "salon": {
+      "title": "Salon experiences",
+      "copy": "Showcase stylists and premium appointments with elegant conversion paths."
+    }
+  },
+  "pricing": {
+    "label": "Pricing",
+    "title": "Flexible plans for teams scaling premium reservations.",
+    "starter": {
+      "description": "For boutique operators launching a polished storefront.",
+      "f1": "1 brand workspace",
+      "f2": "Landing and listing pages",
+      "f3": "Core booking flows"
+    },
+    "growth": {
+      "description": "For multi-site businesses optimizing occupancy and revenue.",
+      "f1": "Advanced dashboard",
+      "f2": "Automation and reminders",
+      "f3": "Multilingual storefronts"
+    },
+    "scale": {
+      "description": "For premium groups needing controls, reporting, and support.",
+      "f1": "Unlimited locations",
+      "f2": "Priority onboarding",
+      "f3": "Custom integrations"
+    }
+  },
+  "testimonials": {
+    "label": "Loved by operators",
+    "title": "Teams choose Teralink when bookings are part of the brand.",
+    "nadia": "We replaced a patchwork of tools with one elegant experience. Guests trust the interface instantly, and our staff moves faster every day.",
+    "leo": "The design quality changed how customers perceived our hotel before they even arrived. Conversion and average booking value both improved.",
+    "sanae": "Teralink feels like a luxury retail product, but it runs our daily operations with zero friction. That balance is rare.",
+    "roles": {
+      "nadia": "Operations Director, Nova Padel",
+      "leo": "Founder, Maison Azure",
+      "sanae": "Studio Manager, Atelier Lumiere"
+    }
+  },
+  "footer": {
+    "tagline": "Premium reservation infrastructure for high-trust service brands.",
+    "product": "Product",
+    "company": "Company",
+    "resources": "Resources",
+    "guides": "Guides",
+    "support": "Support"
+  },
+  "searchPage": {
+    "label": "Discover services",
+    "title": "Find memorable experiences with a booking flow built for confidence.",
+    "copy": "Search by category or city, filter availability, and compare premium service cards at a glance.",
+    "serviceType": "Service type",
+    "location": "Location",
+    "showing": "Showing curated listings"
+  },
+  "details": {
+    "overview": "Overview",
+    "gallery": "Gallery",
+    "availability": "Availability",
+    "about": "About this service",
+    "bookingPanel": "Complete your reservation",
+    "chooseDate": "Choose a date",
+    "chooseSlot": "Choose a time slot",
+    "serviceNotFound": "Service not found"
+  },
+  "dashboard": {
+    "title": "Command center",
+    "copy": "A premium control plane for reservations, inventory, and guest experience.",
+    "overview": "Overview",
+    "reservations": "Reservations",
+    "services": "Services",
+    "calendar": "Calendar",
+    "searchPlaceholder": "Search reservations",
+    "profileRole": "Admin",
+    "opsSuite": "Premium ops suite",
+    "thisWeek": "This week",
+    "review": "Needs review",
+    "table": {
+      "id": "ID",
+      "guest": "Guest",
+      "service": "Service",
+      "date": "Date",
+      "status": "Status"
+    },
+    "metrics": {
+      "occupancy": "Occupancy",
+      "revenue": "Revenue",
+      "conversion": "Conversion",
+      "pending": "Pending"
+    },
+    "tableStatus": {
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "cancelled": "Cancelled"
+    }
+  },
+  "filters": {
+    "football": "Football",
+    "hotel": "Hotel",
+    "salon": "Salon",
+    "wellness": "Wellness",
+    "studio": "Studio"
+  },
+  "days": {
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat",
+    "sun": "Sun"
+  },
+  "services": {
+    "skylineArena": {
+      "description": "Premium football booking with floodlit terrain, smart entry, and automated team coordination.",
+      "feature1": "Floodlit pitch",
+      "feature2": "Instant team invites",
+      "feature3": "Smart locker access"
+    },
+    "azureBoutiqueStay": {
+      "description": "A calm hospitality journey blending direct bookings, concierge upgrades, and loyalty workflows.",
+      "feature1": "Mobile check-in",
+      "feature2": "Upgrade offers",
+      "feature3": "Guest journey automation"
+    },
+    "atelierLumiere": {
+      "description": "Signature salon experiences with stylists, waitlist recovery, and embedded prepayment.",
+      "feature1": "Stylist matching",
+      "feature2": "Waitlist recovery",
+      "feature3": "Prepaid appointments"
+    }
+  }
+}

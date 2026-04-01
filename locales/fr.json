@@ -1,0 +1,225 @@
+{
+  "common": {
+    "search": "Rechercher",
+    "getStarted": "Commencer",
+    "darkMode": "Mode sombre",
+    "lightMode": "Mode clair",
+    "reserveNow": "Reserver maintenant",
+    "viewDetails": "Voir les details",
+    "learnMore": "En savoir plus",
+    "perMonth": "/mois",
+    "close": "Fermer",
+    "live": "En ligne",
+    "export": "Exporter",
+    "startingFrom": "A partir de",
+    "fullName": "Nom complet",
+    "email": "Email",
+    "today": "Aujourd'hui",
+    "tomorrow": "Demain",
+    "weekend": "Week-end",
+    "nextWeek": "Semaine prochaine"
+  },
+  "nav": {
+    "features": "Fonctionnalites",
+    "marketplace": "Marketplace",
+    "dashboard": "Dashboard",
+    "pricing": "Tarifs"
+  },
+  "hero": {
+    "eyebrow": "Orchestration premium des reservations",
+    "title": "Une experience de reservation haut de gamme pour les services modernes.",
+    "subtitle": "Teralink combine decouverte premium, parcours de reservation performants et pilotage operationnel pour les entreprises qui valorisent la marque et la rapidite.",
+    "primaryCta": "Ouvrir le dashboard",
+    "secondaryCta": "Explorer les services",
+    "pulseLabel": "Flux de reservation en direct",
+    "pulseValue": "1 284 reservations",
+    "trusted": "Parcours de reservation fiable",
+    "previewAlt": "Apercu du dashboard Teralink",
+    "occupancyLabel": "Hausse d'occupation",
+    "occupancyCopy": "Des pages de decouverte soignees transforment les visiteurs en clients confiants.",
+    "automationLabel": "Couche d'automatisation"
+  },
+  "stats": {
+    "reservations": "reservations fluidifiees chaque mois",
+    "satisfaction": "de satisfaction client sur des lieux premium",
+    "countries": "pays servis avec des vitrines multilingues"
+  },
+  "features": {
+    "label": "Pourquoi Teralink",
+    "title": "Concu comme un SaaS premium, optimise comme une plateforme d'operations.",
+    "copy": "Chaque point de contact est pense pour la confiance, la rapidite et la clarte - de la decouverte jusqu'aux workflows d'equipe et a l'analyse.",
+    "cards": {
+      "discovery": {
+        "title": "Decouverte a forte conversion",
+        "copy": "Des layouts orientes recherche, des images riches et des cartes premium inspirees d'une navigation de niveau Airbnb."
+      },
+      "automation": {
+        "title": "Automatisation des reservations",
+        "copy": "Synchronisation de disponibilite, listes d'attente, parcours de paiement et selection elegante des horaires avec retour instantane."
+      },
+      "insight": {
+        "title": "Visibilite executive",
+        "copy": "Des metriques en direct, la densite calendrier et l'intelligence reservationnelle pour les operateurs qui veulent le signal en un regard."
+      }
+    }
+  },
+  "workflow": {
+    "label": "Fonctionnement",
+    "title": "Trois etapes de la decouverte aux reservations repetes.",
+    "discovery": {
+      "title": "Decouvrir",
+      "copy": "Les clients recherchent par type de service et par ville, comparent les cartes premium et choisissent rapidement."
+    },
+    "booking": {
+      "title": "Reserver",
+      "copy": "Des calendriers epures et une selection d'horaire sans friction rendent la decision rapide et rassurante."
+    },
+    "ops": {
+      "title": "Piloter",
+      "copy": "Les equipes gerent l'inventaire, les reservations et le revenu avec un dashboard lisible et premium."
+    }
+  },
+  "useCases": {
+    "label": "Cas d'usage",
+    "title": "Concu pour les categories de services ou la presentation compte.",
+    "football": {
+      "title": "Reservation de football",
+      "copy": "Pilotez les terrains, les equipes et l'occupation des creneaux avec une lecture visuelle claire."
+    },
+    "hotel": {
+      "title": "Hotels",
+      "copy": "Offrez une confiance de reservation directe avec de belles chambres, des prix lisibles et des parcours clients fluides."
+    },
+    "salon": {
+      "title": "Experiences salon",
+      "copy": "Mettez en avant les stylistes et les rendez-vous premium avec un parcours de conversion elegant."
+    }
+  },
+  "pricing": {
+    "label": "Tarifs",
+    "title": "Des offres flexibles pour les equipes qui developpent des reservations premium.",
+    "starter": {
+      "description": "Pour les operateurs boutiques qui lancent une vitrine soignee.",
+      "f1": "1 espace marque",
+      "f2": "Pages landing et listing",
+      "f3": "Parcours de reservation essentiels"
+    },
+    "growth": {
+      "description": "Pour les entreprises multi-sites qui optimisent l'occupation et le revenu.",
+      "f1": "Dashboard avance",
+      "f2": "Automatisations et rappels",
+      "f3": "Vitrines multilingues"
+    },
+    "scale": {
+      "description": "Pour les groupes premium avec besoin de controle, reporting et support.",
+      "f1": "Lieux illimites",
+      "f2": "Onboarding prioritaire",
+      "f3": "Integrations sur mesure"
+    }
+  },
+  "testimonials": {
+    "label": "Adore par les equipes",
+    "title": "Les operateurs choisissent Teralink quand la reservation fait partie de la marque.",
+    "nadia": "Nous avons remplace une pile d'outils par une experience unique et elegante. Les clients font confiance a l'interface immediatement et l'equipe va plus vite chaque jour.",
+    "leo": "La qualite visuelle a change la perception de notre hotel avant meme l'arrivee des clients. La conversion et la valeur moyenne des reservations ont progresse.",
+    "sanae": "Teralink ressemble a un produit retail de luxe, tout en faisant tourner nos operations sans friction. Cet equilibre est rare.",
+    "roles": {
+      "nadia": "Directrice des operations, Nova Padel",
+      "leo": "Fondateur, Maison Azure",
+      "sanae": "Responsable studio, Atelier Lumiere"
+    }
+  },
+  "footer": {
+    "tagline": "Infrastructure de reservation premium pour les marques de services a forte confiance.",
+    "product": "Produit",
+    "company": "Societe",
+    "resources": "Ressources",
+    "guides": "Guides",
+    "support": "Support"
+  },
+  "searchPage": {
+    "label": "Decouvrir les services",
+    "title": "Trouvez des experiences memorables avec un parcours de reservation concu pour la confiance.",
+    "copy": "Recherchez par categorie ou par ville, filtrez la disponibilite et comparez des cartes premium en un coup d'oeil.",
+    "serviceType": "Type de service",
+    "location": "Lieu",
+    "showing": "Affichage des offres selectionnees"
+  },
+  "details": {
+    "overview": "Vue d'ensemble",
+    "gallery": "Galerie",
+    "availability": "Disponibilite",
+    "about": "A propos de ce service",
+    "bookingPanel": "Finaliser la reservation",
+    "chooseDate": "Choisir une date",
+    "chooseSlot": "Choisir un horaire",
+    "serviceNotFound": "Service introuvable"
+  },
+  "dashboard": {
+    "title": "Centre de pilotage",
+    "copy": "Un poste de commande premium pour les reservations, l'inventaire et l'experience client.",
+    "overview": "Vue globale",
+    "reservations": "Reservations",
+    "services": "Services",
+    "calendar": "Calendrier",
+    "searchPlaceholder": "Rechercher des reservations",
+    "profileRole": "Admin",
+    "opsSuite": "Suite d'operations premium",
+    "thisWeek": "Cette semaine",
+    "review": "A verifier",
+    "table": {
+      "id": "ID",
+      "guest": "Client",
+      "service": "Service",
+      "date": "Date",
+      "status": "Statut"
+    },
+    "metrics": {
+      "occupancy": "Occupation",
+      "revenue": "Revenu",
+      "conversion": "Conversion",
+      "pending": "En attente"
+    },
+    "tableStatus": {
+      "confirmed": "Confirmee",
+      "pending": "En attente",
+      "cancelled": "Annulee"
+    }
+  },
+  "filters": {
+    "football": "Football",
+    "hotel": "Hotel",
+    "salon": "Salon",
+    "wellness": "Bien-etre",
+    "studio": "Studio"
+  },
+  "days": {
+    "mon": "Lun",
+    "tue": "Mar",
+    "wed": "Mer",
+    "thu": "Jeu",
+    "fri": "Ven",
+    "sat": "Sam",
+    "sun": "Dim"
+  },
+  "services": {
+    "skylineArena": {
+      "description": "Reservation de football premium avec terrain eclaire, acces intelligent et coordination automatisee des equipes.",
+      "feature1": "Terrain eclaire",
+      "feature2": "Invitations d'equipe instantanees",
+      "feature3": "Acces vestiaire intelligent"
+    },
+    "azureBoutiqueStay": {
+      "description": "Une experience hoteliere apaisante qui combine reservations directes, upgrades concierge et workflows de fidelisation.",
+      "feature1": "Check-in mobile",
+      "feature2": "Offres d'upgrade",
+      "feature3": "Automatisation du parcours client"
+    },
+    "atelierLumiere": {
+      "description": "Des experiences salon signatures avec matching stylistes, recuperation de liste d'attente et prepaiement integre.",
+      "feature1": "Matching styliste",
+      "feature2": "Recuperation de liste d'attente",
+      "feature3": "Rendez-vous prepayes"
+    }
+  }
+}
