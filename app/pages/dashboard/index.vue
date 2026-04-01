@@ -8,6 +8,17 @@ definePageMeta({
 
 const { t } = useI18n()
 const loading = ref(false)
+const searchTerm = ref('')
+const filteredReservations = computed(() => {
+  const term = searchTerm.value.trim().toLowerCase()
+  if (!term) {
+    return reservations
+  }
+
+  return reservations.filter((row) =>
+    [row.id, row.customer, row.service, row.date, row.time].join(' ').toLowerCase().includes(term)
+  )
+})
 </script>
 
 <template>

@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { reservations } from '~/data/content'
+
 definePageMeta({ layout: 'dashboard' })
 
 const { t } = useI18n()

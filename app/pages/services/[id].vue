@@ -118,7 +118,8 @@ const openGallery = (index: number) => {
           :price="currentService.price"
           :selected-date="selectedDate"
           :selected-time="selectedTime"
-          :guests="selectedGuests"
+          :selected-guests="selectedGuests"
+          @update:selected-guests="selectedGuests = $event"
           @reserve="showGalleryModal = true"
         />
       </div>

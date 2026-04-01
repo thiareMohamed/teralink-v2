@@ -10,6 +10,7 @@ const nav = computed(() => [
 ])
 
 const sidebarOpen = ref(true)
+const topbarSearch = ref('')
 </script>
 
 <template>
@@ -56,11 +57,11 @@ const sidebarOpen = ref(true)
           class="sticky top-0 z-20 border-b border-slate-200/60 bg-white/75 px-4 py-3 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-900/70 md:px-8"
         >
           <div class="flex flex-wrap items-center justify-between gap-3">
-            <TlInput :model-value="''" :placeholder="t('dashboard.searchPlaceholder')" class="max-w-lg" />
+            <TlInput v-model="topbarSearch" :placeholder="t('dashboard.searchPlaceholder')" class="max-w-lg" />
             <div class="flex items-center gap-2">
               <TlLanguageSwitcher />
               <TlThemeToggle />
-              <TlAvatar alt="Admin Team" src="https://i.pravatar.cc/80?img=15" />
+              <TlAvatar name="Admin Team" src="https://i.pravatar.cc/80?img=15" />
             </div>
           </div>
         </header>

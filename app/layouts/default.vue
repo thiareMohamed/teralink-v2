@@ -8,7 +8,7 @@ const { t, landing } = useI18n()
       <div class="tl-container flex h-16 items-center justify-between">
         <NuxtLink to="/" class="flex items-center gap-2 text-sm font-semibold">
           <span
-            class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-cyan-400 text-sm font-black text-white shadow-brand"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-cyan-400 text-sm font-black text-white shadow-soft"
           >
             T
           </span>
