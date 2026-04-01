@@ -1,0 +1,237 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "search": "Explorer",
+    "dashboard": "Tableau de bord",
+    "login": "Connexion",
+    "signup": "Commencer",
+    "logout": "Déconnexion",
+    "profile": "Profil",
+    "settings": "Paramètres"
+  },
+  "hero": {
+    "badge": "L'avenir des réservations",
+    "title": "Réservez tout,",
+    "title2": "Partout, Instantanément",
+    "subtitle": "Teralink vous connecte aux terrains de football, hôtels, salons et plus — avec une expérience de réservation fluide.",
+    "cta": "Commencer gratuitement",
+    "cta_secondary": "Voir la démo",
+    "stats": {
+      "businesses": "10 000+ entreprises",
+      "bookings": "500K+ réservations",
+      "countries": "25+ pays"
+    }
+  },
+  "features": {
+    "title": "Tout ce dont vous avez besoin pour",
+    "title2": "gérer les réservations",
+    "subtitle": "Une plateforme complète pour les entreprises modernes et leurs clients.",
+    "instant": {
+      "title": "Réservation instantanée",
+      "desc": "Disponibilité en temps réel et réservation en un clic. Sans aller-retour."
+    },
+    "calendar": {
+      "title": "Calendrier intelligent",
+      "desc": "Interface calendrier avec gestion des disponibilités et détection des conflits."
+    },
+    "payments": {
+      "title": "Paiements sécurisés",
+      "desc": "Traitement des paiements intégré avec prise en charge de plusieurs devises."
+    },
+    "analytics": {
+      "title": "Analyses approfondies",
+      "desc": "Comprenez votre activité avec les revenus, heures de pointe et tendances clients."
+    },
+    "notifications": {
+      "title": "Notifications intelligentes",
+      "desc": "Rappels et confirmations automatisés par email et SMS."
+    },
+    "multiplatform": {
+      "title": "Tout appareil",
+      "desc": "Expérience entièrement responsive sur mobile, tablette et bureau."
+    }
+  },
+  "how": {
+    "title": "Opérationnel en",
+    "title2": "3 étapes simples",
+    "step1": {
+      "title": "Listez votre entreprise",
+      "desc": "Créez votre profil, ajoutez des services et définissez vos disponibilités en quelques minutes."
+    },
+    "step2": {
+      "title": "Les clients réservent en ligne",
+      "desc": "Vos clients vous trouvent, vérifient la disponibilité et réservent instantanément — 24h/24."
+    },
+    "step3": {
+      "title": "Développez vos revenus",
+      "desc": "Suivez les réservations, collectez les paiements et ravissez vos clients sans effort."
+    }
+  },
+  "usecases": {
+    "title": "Conçu pour chaque",
+    "title2": "activité de réservation",
+    "football": {
+      "title": "Terrains de football",
+      "desc": "Réservation de créneaux horaires, gestion d'équipe et disponibilité en temps réel."
+    },
+    "hotel": {
+      "title": "Hôtels & Séjours",
+      "desc": "Réservation de chambres avec check-in/check-out, tarification saisonnière et gestion des hôtes."
+    },
+    "salon": {
+      "title": "Salons & Spas",
+      "desc": "Planification du personnel, menus de services et gestion des rendez-vous clients."
+    }
+  },
+  "pricing": {
+    "title": "Tarification simple et",
+    "title2": "transparente",
+    "subtitle": "Commencez gratuitement, évoluez selon vos besoins. Sans frais cachés.",
+    "monthly": "Mensuel",
+    "yearly": "Annuel",
+    "save": "Économisez 20%",
+    "starter": {
+      "name": "Débutant",
+      "price": "0",
+      "period": "/mois",
+      "desc": "Parfait pour les petites entreprises qui débutent.",
+      "cta": "Commencer gratuitement",
+      "features": [
+        "Jusqu'à 50 réservations/mois",
+        "1 service listé",
+        "Calendrier de base",
+        "Notifications par email",
+        "Support communautaire"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "29",
+      "period": "/mois",
+      "desc": "Pour les entreprises en croissance qui ont besoin de plus de puissance.",
+      "cta": "Essai Pro gratuit",
+      "badge": "Le plus populaire",
+      "features": [
+        "Réservations illimitées",
+        "10 services listés",
+        "Calendrier avancé & analyses",
+        "Notifications email & SMS",
+        "Traitement des paiements",
+        "Support prioritaire"
+      ]
+    },
+    "enterprise": {
+      "name": "Entreprise",
+      "price": "99",
+      "period": "/mois",
+      "desc": "Pour les grandes opérations nécessitant un contrôle total.",
+      "cta": "Contacter les ventes",
+      "features": [
+        "Tout dans Pro",
+        "Listes illimitées",
+        "Marque personnalisée",
+        "Accès API",
+        "Gestionnaire de compte dédié",
+        "Garantie SLA"
+      ]
+    }
+  },
+  "testimonials": {
+    "title": "Aimé par les entreprises",
+    "title2": "du monde entier",
+    "subtitle": "Découvrez ce que nos clients disent de Teralink."
+  },
+  "footer": {
+    "tagline": "La plateforme de réservation premium pour les entreprises modernes.",
+    "product": "Produit",
+    "company": "Entreprise",
+    "legal": "Légal",
+    "copyright": "© 2025 Teralink. Tous droits réservés."
+  },
+  "search": {
+    "title": "Trouvez et réservez",
+    "title2": "votre service idéal",
+    "placeholder": "Cherchez football, hôtel, salon...",
+    "location": "Emplacement",
+    "type": "Type de service",
+    "all_types": "Tous les types",
+    "football": "Football",
+    "hotel": "Hôtel",
+    "salon": "Salon",
+    "search_btn": "Rechercher",
+    "results": "{count} résultats trouvés",
+    "no_results": "Aucun service trouvé",
+    "per_hour": "/h",
+    "per_night": "/nuit",
+    "per_session": "/séance",
+    "book_now": "Réserver",
+    "view_details": "Voir les détails"
+  },
+  "service": {
+    "about": "À propos de ce service",
+    "location": "Emplacement",
+    "availability": "Disponibilité",
+    "gallery": "Galerie",
+    "book": "Réserver maintenant",
+    "select_date": "Sélectionner une date",
+    "select_time": "Sélectionner un créneau",
+    "total": "Total",
+    "confirm": "Confirmer la réservation",
+    "rating": "Note",
+    "reviews": "avis"
+  },
+  "booking": {
+    "select_date": "Choisir une date",
+    "select_slot": "Choisir un créneau",
+    "summary": "Résumé de la réservation",
+    "service": "Service",
+    "date": "Date",
+    "time": "Heure",
+    "duration": "Durée",
+    "price": "Prix",
+    "total": "Total",
+    "confirm": "Confirmer & Payer",
+    "cancel": "Annuler",
+    "success_title": "Réservation confirmée !",
+    "success_desc": "Votre réservation a été confirmée. Vérifiez votre email pour les détails."
+  },
+  "dashboard": {
+    "overview": "Vue d'ensemble",
+    "reservations": "Réservations",
+    "services": "Mes services",
+    "calendar": "Calendrier",
+    "settings": "Paramètres",
+    "total_bookings": "Total réservations",
+    "revenue": "Revenus",
+    "active_services": "Services actifs",
+    "rating": "Note moyenne",
+    "recent_bookings": "Réservations récentes",
+    "quick_actions": "Actions rapides",
+    "add_service": "Ajouter un service",
+    "view_calendar": "Voir le calendrier",
+    "export": "Exporter",
+    "this_month": "Ce mois",
+    "vs_last": "vs mois dernier"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Quelque chose s'est mal passé",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "all": "Tous",
+    "yes": "Oui",
+    "no": "Non",
+    "or": "ou"
+  }
+}

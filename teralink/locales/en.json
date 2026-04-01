@@ -1,0 +1,237 @@
+{
+  "nav": {
+    "home": "Home",
+    "search": "Explore",
+    "dashboard": "Dashboard",
+    "login": "Sign In",
+    "signup": "Get Started",
+    "logout": "Sign Out",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "hero": {
+    "badge": "The Future of Reservations",
+    "title": "Book Anything,",
+    "title2": "Anywhere, Instantly",
+    "subtitle": "Teralink connects you to football pitches, hotels, salons and more — with a seamless booking experience you'll love.",
+    "cta": "Start Booking Free",
+    "cta_secondary": "View Demo",
+    "stats": {
+      "businesses": "10,000+ Businesses",
+      "bookings": "500K+ Bookings",
+      "countries": "25+ Countries"
+    }
+  },
+  "features": {
+    "title": "Everything you need to",
+    "title2": "manage reservations",
+    "subtitle": "A complete platform built for modern businesses and their customers.",
+    "instant": {
+      "title": "Instant Booking",
+      "desc": "Real-time availability and one-click booking. No back-and-forth."
+    },
+    "calendar": {
+      "title": "Smart Calendar",
+      "desc": "Beautiful calendar interface with availability management and conflict detection."
+    },
+    "payments": {
+      "title": "Secure Payments",
+      "desc": "Built-in payment processing with support for multiple currencies."
+    },
+    "analytics": {
+      "title": "Deep Analytics",
+      "desc": "Understand your business with revenue insights, peak hours and customer trends."
+    },
+    "notifications": {
+      "title": "Smart Notifications",
+      "desc": "Automated reminders and confirmations via email and SMS."
+    },
+    "multiplatform": {
+      "title": "Any Device",
+      "desc": "Fully responsive experience across mobile, tablet and desktop."
+    }
+  },
+  "how": {
+    "title": "Up and running in",
+    "title2": "3 simple steps",
+    "step1": {
+      "title": "List Your Business",
+      "desc": "Create your profile, add services and set your availability in minutes."
+    },
+    "step2": {
+      "title": "Customers Book Online",
+      "desc": "Your clients find you, check availability and book instantly — 24/7."
+    },
+    "step3": {
+      "title": "Grow Your Revenue",
+      "desc": "Track bookings, collect payments and delight your customers effortlessly."
+    }
+  },
+  "usecases": {
+    "title": "Built for every",
+    "title2": "reservation business",
+    "football": {
+      "title": "Football Pitches",
+      "desc": "Hourly slot booking, team management and pitch availability in real-time."
+    },
+    "hotel": {
+      "title": "Hotels & Stays",
+      "desc": "Room booking with check-in/check-out, seasonal pricing and guest management."
+    },
+    "salon": {
+      "title": "Salons & Spas",
+      "desc": "Staff scheduling, service menus and client appointment management."
+    }
+  },
+  "pricing": {
+    "title": "Simple, transparent",
+    "title2": "pricing",
+    "subtitle": "Start free, scale as you grow. No hidden fees.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "Save 20%",
+    "starter": {
+      "name": "Starter",
+      "price": "0",
+      "period": "/month",
+      "desc": "Perfect for small businesses just getting started.",
+      "cta": "Get Started Free",
+      "features": [
+        "Up to 50 bookings/month",
+        "1 service listing",
+        "Basic calendar",
+        "Email notifications",
+        "Community support"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "29",
+      "period": "/month",
+      "desc": "For growing businesses that need more power.",
+      "cta": "Start Pro Trial",
+      "badge": "Most Popular",
+      "features": [
+        "Unlimited bookings",
+        "10 service listings",
+        "Advanced calendar & analytics",
+        "Email & SMS notifications",
+        "Payment processing",
+        "Priority support"
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "99",
+      "period": "/month",
+      "desc": "For large operations that need full control.",
+      "cta": "Contact Sales",
+      "features": [
+        "Everything in Pro",
+        "Unlimited listings",
+        "Custom branding",
+        "API access",
+        "Dedicated account manager",
+        "SLA guarantee"
+      ]
+    }
+  },
+  "testimonials": {
+    "title": "Loved by businesses",
+    "title2": "worldwide",
+    "subtitle": "See what our customers are saying about Teralink."
+  },
+  "footer": {
+    "tagline": "The premium reservation platform for modern businesses.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "copyright": "© 2025 Teralink. All rights reserved."
+  },
+  "search": {
+    "title": "Find & Book",
+    "title2": "Your Perfect Service",
+    "placeholder": "Search football, hotel, salon...",
+    "location": "Location",
+    "type": "Service Type",
+    "all_types": "All Types",
+    "football": "Football",
+    "hotel": "Hotel",
+    "salon": "Salon",
+    "search_btn": "Search",
+    "results": "{count} results found",
+    "no_results": "No services found",
+    "per_hour": "/hr",
+    "per_night": "/night",
+    "per_session": "/session",
+    "book_now": "Book Now",
+    "view_details": "View Details"
+  },
+  "service": {
+    "about": "About this service",
+    "location": "Location",
+    "availability": "Availability",
+    "gallery": "Gallery",
+    "book": "Reserve Now",
+    "select_date": "Select a date",
+    "select_time": "Select a time slot",
+    "total": "Total",
+    "confirm": "Confirm Reservation",
+    "rating": "Rating",
+    "reviews": "reviews"
+  },
+  "booking": {
+    "select_date": "Pick a Date",
+    "select_slot": "Choose Time Slot",
+    "summary": "Booking Summary",
+    "service": "Service",
+    "date": "Date",
+    "time": "Time",
+    "duration": "Duration",
+    "price": "Price",
+    "total": "Total",
+    "confirm": "Confirm & Pay",
+    "cancel": "Cancel",
+    "success_title": "Booking Confirmed!",
+    "success_desc": "Your reservation has been confirmed. Check your email for details."
+  },
+  "dashboard": {
+    "overview": "Overview",
+    "reservations": "Reservations",
+    "services": "My Services",
+    "calendar": "Calendar",
+    "settings": "Settings",
+    "total_bookings": "Total Bookings",
+    "revenue": "Revenue",
+    "active_services": "Active Services",
+    "rating": "Average Rating",
+    "recent_bookings": "Recent Bookings",
+    "quick_actions": "Quick Actions",
+    "add_service": "Add Service",
+    "view_calendar": "View Calendar",
+    "export": "Export",
+    "this_month": "This month",
+    "vs_last": "vs last month"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "all": "All",
+    "yes": "Yes",
+    "no": "No",
+    "or": "or"
+  }
+}
