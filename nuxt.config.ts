@@ -30,7 +30,7 @@ export default defineNuxtConfig({
       { code: "fr", file: "fr.json", name: "Francais" }
     ],
     lazy: true,
-    langDir: "locales"
+    langDir: "../locales"
   },
   tailwindcss: {
     viewer: false
