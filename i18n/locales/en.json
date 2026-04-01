@@ -1,0 +1,179 @@
+{
+  "nav": {
+    "home": "Home",
+    "search": "Search",
+    "dashboard": "Dashboard",
+    "signIn": "Sign in",
+    "getStarted": "Get started"
+  },
+  "hero": {
+    "badge": "Trusted reservations for modern businesses",
+    "title": "Book experiences people remember",
+    "subtitle": "Teralink connects guests with premium venues—football pitches, hotels, salons—with a checkout that feels as polished as your brand.",
+    "cta": "Get started",
+    "secondary": "Browse spaces",
+    "stats": {
+      "bookings": "Bookings orchestrated",
+      "rating": "Average partner rating",
+      "countries": "Countries live"
+    }
+  },
+  "features": {
+    "title": "Everything you expect from a premium platform",
+    "subtitle": "Purpose-built for operators who care about craft—fast, calm, and obsessively detailed.",
+    "items": {
+      "realtime": {
+        "title": "Real-time availability",
+        "desc": "Inventory syncs instantly across channels so you never double-book."
+      },
+      "payments": {
+        "title": "Payments that convert",
+        "desc": "Stripe-grade flows with local methods and transparent fees."
+      },
+      "insights": {
+        "title": "Insightful analytics",
+        "desc": "Know your peak hours, repeat guests, and revenue at a glance."
+      },
+      "brand": {
+        "title": "On-brand experiences",
+        "desc": "White-label touchpoints that feel native to your business."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "Three calm steps from discovery to confirmed reservation.",
+    "steps": {
+      "1": { "title": "Discover", "desc": "Search by service, city, or vibe. Rich imagery helps guests choose with confidence." },
+      "2": { "title": "Customize", "desc": "Pick date, time, and add-ons. Pricing updates live as selections change." },
+      "3": { "title": "Confirm", "desc": "Secure checkout with instant confirmation and calendar sync." }
+    }
+  },
+  "useCases": {
+    "title": "Built for how you operate",
+    "subtitle": "Whether you run a pitch, a boutique hotel, or a salon row—Teralink adapts.",
+    "football": { "title": "Football & pitches", "desc": "Slot-based booking, team sizes, and floodlight add-ons." },
+    "hotel": { "title": "Boutique hotels", "desc": "Room types, packages, and seasonal rate rules." },
+    "salon": { "title": "Salons & studios", "desc": "Stylist routing, service bundles, and waitlist-friendly flows." }
+  },
+  "pricing": {
+    "title": "Simple, transparent pricing",
+    "subtitle": "Start free. Scale when your volume does.",
+    "starter": { "name": "Starter", "price": "0", "period": "/mo", "desc": "For solo operators testing the waters.", "cta": "Start free" },
+    "pro": { "name": "Pro", "price": "49", "period": "/mo", "desc": "For growing teams that need automation.", "cta": "Start trial", "popular": "Most popular" },
+    "enterprise": { "name": "Enterprise", "price": "Custom", "period": "", "desc": "SLA, SSO, and dedicated success.", "cta": "Talk to sales" },
+    "features": {
+      "listings": "Up to {n} active listings",
+      "analytics": "Advanced analytics",
+      "api": "API & webhooks",
+      "support": "Priority support"
+    }
+  },
+  "testimonials": {
+    "title": "Loved by operators worldwide",
+    "subtitle": "Teams that refuse to ship mediocre booking UX.",
+    "quotes": {
+      "1": { "body": "We replaced three tools with Teralink. Conversion on mobile doubled.", "author": "Amélie D.", "role": "COO, Lumière Hotels" },
+      "2": { "body": "The dashboard is the first one our staff actually enjoys using.", "author": "Marcus T.", "role": "Founder, Urban Pitch" },
+      "3": { "body": "Glassmorphism done right—not gimmicky. Our guests notice.", "author": "Sofia R.", "role": "Director, Atelier Nine" }
+    }
+  },
+  "footer": {
+    "tagline": "Premium reservations for ambitious brands.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "careers": "Careers",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "demoListing": "Demo listing"
+  },
+  "search": {
+    "title": "Find your next experience",
+    "placeholder": "Search venues, cities, or services…",
+    "filters": "Filters",
+    "serviceType": "Service type",
+    "location": "Location",
+    "allTypes": "All types",
+    "locationPlaceholder": "Paris, Lyon…",
+    "apply": "Apply filters",
+    "results": "{count} places",
+    "empty": "No matches—try widening your filters."
+  },
+  "service": {
+    "from": "From",
+    "perSession": "per session",
+    "night": "per night",
+    "rating": "Guest rating",
+    "reviews": "reviews",
+    "about": "About",
+    "gallery": "Gallery",
+    "availability": "Availability",
+    "selectDate": "Select a date",
+    "selectTime": "Time",
+    "reserve": "Reserve now",
+    "location": "Location",
+    "amenities": "Highlights"
+  },
+  "booking": {
+    "title": "Complete your reservation",
+    "subtitle": "Review details and confirm your slot.",
+    "summary": "Summary",
+    "guests": "Guests",
+    "total": "Total",
+    "confirm": "Confirm reservation",
+    "back": "Back to listing"
+  },
+  "dashboard": {
+    "overview": "Overview",
+    "reservations": "Reservations",
+    "services": "Services",
+    "calendar": "Calendar",
+    "searchPlaceholder": "Search reservations…",
+    "stats": {
+      "revenue": "Revenue (30d)",
+      "bookings": "New bookings",
+      "occupancy": "Occupancy",
+      "avgValue": "Avg. booking value"
+    },
+    "table": {
+      "guest": "Guest",
+      "service": "Service",
+      "date": "Date",
+      "status": "Status",
+      "amount": "Amount"
+    },
+    "servicesMgmt": {
+      "title": "Your services",
+      "add": "Add service",
+      "active": "Active listings"
+    },
+    "calendarView": {
+      "title": "Team calendar",
+      "subtitle": "Drag-friendly week view coming soon—today’s snapshot below."
+    },
+    "vsLastMonth": "vs last month",
+    "viewListing": "View listing",
+    "calendarBlock": "Reservation"
+  },
+  "badges": {
+    "confirmed": "Confirmed",
+    "pending": "Pending",
+    "cancelled": "Cancelled"
+  },
+  "common": {
+    "loading": "Loading…",
+    "close": "Close",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "landing": {
+    "previewModal": "Preview",
+    "modalTitle": "See Teralink in context",
+    "dropdownTrigger": "Quick links",
+    "tabFlow": "Flow",
+    "tabBilling": "Billing"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "search": "Recherche",
+    "dashboard": "Tableau de bord",
+    "signIn": "Connexion",
+    "getStarted": "Commencer"
+  },
+  "hero": {
+    "badge": "Réservations de confiance pour les entreprises modernes",
+    "title": "Réservez des expériences mémorables",
+    "subtitle": "Teralink met en relation les clients avec des lieux premium—terrains, hôtels, salons—avec un parcours aussi soigné que votre marque.",
+    "cta": "Commencer",
+    "secondary": "Parcourir les lieux",
+    "stats": {
+      "bookings": "Réservations orchestrées",
+      "rating": "Note moyenne partenaires",
+      "countries": "Pays actifs"
+    }
+  },
+  "features": {
+    "title": "Tout ce qu’on attend d’une plateforme premium",
+    "subtitle": "Conçu pour les opérateurs exigeants—rapide, apaisant, obsessionnellement détaillé.",
+    "items": {
+      "realtime": {
+        "title": "Disponibilité en temps réel",
+        "desc": "L’inventaire se synchronise instantanément pour éviter les doubles réservations."
+      },
+      "payments": {
+        "title": "Paiements qui convertissent",
+        "desc": "Parcours dignes des meilleurs standards, avec méthodes locales et frais transparents."
+      },
+      "insights": {
+        "title": "Analyses pertinentes",
+        "desc": "Heures de pointe, clients fidèles et revenus en un coup d’œil."
+      },
+      "brand": {
+        "title": "Expériences à votre image",
+        "desc": "Points de contact white-label qui semblent natifs à votre activité."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "subtitle": "Trois étapes simples de la découverte à la confirmation.",
+    "steps": {
+      "1": { "title": "Découvrir", "desc": "Recherchez par service, ville ou ambiance. Des visuels riches rassurent vos clients." },
+      "2": { "title": "Personnaliser", "desc": "Choisissez date, heure et options. Le prix se met à jour en direct." },
+      "3": { "title": "Confirmer", "desc": "Paiement sécurisé, confirmation instantanée et synchro calendrier." }
+    }
+  },
+  "useCases": {
+    "title": "Pensé pour votre métier",
+    "subtitle": "Terrain, hôtel boutique ou rangée de salons—Teralink s’adapte.",
+    "football": { "title": "Football & terrains", "desc": "Créneaux, tailles d’équipe et options éclairage." },
+    "hotel": { "title": "Hôtels boutique", "desc": "Types de chambres, forfaits et tarifs saisonniers." },
+    "salon": { "title": "Salons & studios", "desc": "Routing coiffeur, packs de services et listes d’attente." }
+  },
+  "pricing": {
+    "title": "Tarifs simples et transparents",
+    "subtitle": "Commencez gratuitement. Grandissez avec votre volume.",
+    "starter": { "name": "Starter", "price": "0", "period": "/mois", "desc": "Pour les indépendants qui testent.", "cta": "Commencer gratuitement" },
+    "pro": { "name": "Pro", "price": "49", "period": "/mois", "desc": "Pour les équipes en croissance qui automatisent.", "cta": "Essai gratuit", "popular": "Le plus populaire" },
+    "enterprise": { "name": "Enterprise", "price": "Sur mesure", "period": "", "desc": "SLA, SSO et succès client dédié.", "cta": "Parler aux ventes" },
+    "features": {
+      "listings": "Jusqu’à {n} annonces actives",
+      "analytics": "Analyses avancées",
+      "api": "API & webhooks",
+      "support": "Support prioritaire"
+    }
+  },
+  "testimonials": {
+    "title": "Plébiscité par les opérateurs",
+    "subtitle": "Des équipes qui refusent une UX de réservation médiocre.",
+    "quotes": {
+      "1": { "body": "Nous avons remplacé trois outils par Teralink. La conversion mobile a doublé.", "author": "Amélie D.", "role": "COO, Lumière Hotels" },
+      "2": { "body": "Le tableau de bord est le premier que notre équipe utilise avec plaisir.", "author": "Marcus T.", "role": "Fondateur, Urban Pitch" },
+      "3": { "body": "Le glassmorphism est réussi—pas gadget. Nos clients le remarquent.", "author": "Sofia R.", "role": "Directrice, Atelier Nine" }
+    }
+  },
+  "footer": {
+    "tagline": "Réservations premium pour les marques ambitieuses.",
+    "product": "Produit",
+    "company": "Entreprise",
+    "legal": "Mentions",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "careers": "Carrières",
+    "contact": "Contact",
+    "rights": "Tous droits réservés.",
+    "demoListing": "Annonce démo"
+  },
+  "search": {
+    "title": "Trouvez votre prochaine expérience",
+    "placeholder": "Lieux, villes ou services…",
+    "filters": "Filtres",
+    "serviceType": "Type de service",
+    "location": "Lieu",
+    "allTypes": "Tous les types",
+    "locationPlaceholder": "Paris, Lyon…",
+    "apply": "Appliquer",
+    "results": "{count} lieux",
+    "empty": "Aucun résultat—élargissez vos filtres."
+  },
+  "service": {
+    "from": "À partir de",
+    "perSession": "par séance",
+    "night": "par nuit",
+    "rating": "Note clients",
+    "reviews": "avis",
+    "about": "À propos",
+    "gallery": "Galerie",
+    "availability": "Disponibilités",
+    "selectDate": "Choisir une date",
+    "selectTime": "Heure",
+    "reserve": "Réserver",
+    "location": "Emplacement",
+    "amenities": "Points forts"
+  },
+  "booking": {
+    "title": "Finaliser la réservation",
+    "subtitle": "Vérifiez les détails et confirmez votre créneau.",
+    "summary": "Récapitulatif",
+    "guests": "Invités",
+    "total": "Total",
+    "confirm": "Confirmer la réservation",
+    "back": "Retour à l’annonce"
+  },
+  "dashboard": {
+    "overview": "Vue d’ensemble",
+    "reservations": "Réservations",
+    "services": "Services",
+    "calendar": "Calendrier",
+    "searchPlaceholder": "Rechercher des réservations…",
+    "stats": {
+      "revenue": "Chiffre d’affaires (30j)",
+      "bookings": "Nouvelles réservations",
+      "occupancy": "Taux d’occupation",
+      "avgValue": "Panier moyen"
+    },
+    "table": {
+      "guest": "Client",
+      "service": "Service",
+      "date": "Date",
+      "status": "Statut",
+      "amount": "Montant"
+    },
+    "servicesMgmt": {
+      "title": "Vos services",
+      "add": "Ajouter un service",
+      "active": "Annonces actives"
+    },
+    "calendarView": {
+      "title": "Calendrier équipe",
+      "subtitle": "Vue semaine bientôt—aperçu du jour ci-dessous."
+    },
+    "vsLastMonth": "vs mois dernier",
+    "viewListing": "Voir l’annonce",
+    "calendarBlock": "Réservation"
+  },
+  "badges": {
+    "confirmed": "Confirmé",
+    "pending": "En attente",
+    "cancelled": "Annulé"
+  },
+  "common": {
+    "loading": "Chargement…",
+    "close": "Fermer",
+    "cancel": "Annuler",
+    "save": "Enregistrer"
+  },
+  "landing": {
+    "previewModal": "Aperçu",
+    "modalTitle": "Teralink en contexte",
+    "dropdownTrigger": "Liens rapides",
+    "tabFlow": "Parcours",
+    "tabBilling": "Paiements"
+  }
+}
