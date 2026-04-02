@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 248 250 252;
+    --surface: 255 255 255;
+    --text: 15 23 42;
+    --muted: 100 116 139;
+    --brand: 79 70 229;
+  }
+
+  .dark {
+    --bg: 15 23 42;
+    --surface: 15 23 42;
+    --text: 226 232 240;
+    --muted: 148 163 184;
+    --brand: 129 140 248;
+  }
+
+  * {
+    @apply border-slate-200/70 dark:border-slate-800;
+  }
+
+  html,
+  body,
+  #__nuxt {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+    background-image:
+      radial-gradient(circle at 5% 5%, rgba(79, 70, 229, 0.1), transparent 36%),
+      radial-gradient(circle at 95% 2%, rgba(34, 211, 238, 0.08), transparent 34%);
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .glass {
+    @apply border border-white/60 bg-white/70 backdrop-blur-xl dark:border-slate-800/80 dark:bg-slate-900/65;
+  }
+
+  .card-soft {
+    @apply rounded-3xl border border-slate-200/70 bg-white shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-premium dark:border-slate-800 dark:bg-slate-900;
+  }
+
+  .headline {
+    @apply text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl;
+  }
+
+  .subtle-text {
+    @apply text-slate-600 dark:text-slate-300;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-brand-gradient bg-clip-text text-transparent;
+  }
+
+  .page-enter-active,
+  .page-leave-active {
+    transition: all 0.25s ease;
+  }
+
+  .page-enter-from,
+  .page-leave-to {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  .layout-enter-active,
+  .layout-leave-active {
+    transition: opacity 0.2s ease;
+  }
+
+  .layout-enter-from,
+  .layout-leave-to {
+    opacity: 0;
+  }
+}
